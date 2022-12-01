@@ -6,3 +6,4 @@ https://github.com/nangarita-coder/Proyecto1-BI/blob/main/Proyecto%201_Documento
 https://github.com/nangarita-coder/Proyecto1-BI/blob/main/Proyecto%201%20(1).pdf  
 # Video Proyecto 1
 https://youtu.be/P7tYnbtCGQs
+https://www.youtube.com/watch?v=KhjSYbTcsSc
